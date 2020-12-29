@@ -27,37 +27,35 @@ The first describes how the control should respond to user input and the second 
 You can check any of the standard controls for implementation examples but here's a simplified version:
 
 ```cpp
-// randomizer.h
-
 // control which randomizes a boolean value when the user prompts it to
 class randomizer : public input_control<bool>
 {
 protected:
-    void _update_body() override;
+	void _update_body() override;
 
 public:
-    randomizer(std::string name, std::string title) : control(name title, true) {}
+	randomizer(std::string name, std::string title) : control(name, title, true) {}
 
-    bool _handle_event(key_event&) override;
-}
+	bool _handle_input(key_event&) override;
+};
 
 // randomizer.cpp
 
 void randomizer::_update_body()
 {
-    _body->add("Value: " + (m_value ? "True" : "False"));
+	_body->add(title() + " value: " + std::string(m_value ? "True" : "False"));
 }
 
-bool _handle_event(key_event& event)
+bool randomizer::_handle_input(key_event& event)
 {
-    // only handle enter key presses
-    if (event.code != VK_RETURN)
-        return false;
+	// only handle enter key presses
+	if (event.code != VK_RETURN)
+		return false;
 
-    // randomize value
-    m_value = rand() % 2;
+	// randomize value
+	m_value = rand() % 2;
 
-    // indicate that the body of the control should update to reflect the new value
-    return true;
+	// indicate that the body of the control should update to reflect the new value
+	return true;
 }
 ```
