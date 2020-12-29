@@ -3,21 +3,23 @@ It is recommended that you read through the [structure page](https://github.com/
 ## Classes
 
 There are primarily three _classes_ of controls which can be inherited from:
-1. Normal control - doesn't do anything special
-2. Input control - has extra functionality for getting user input
-3. Container control - has extra functionality for containing other controls
+1. `control` - a normal control with no extra functionality
+2. `input_control` - type of control which has a retrievable and settable value, most often used for user input (e.g. `textfield`, `checkbox` et c.)
+3. `container_control` - type of control which contains other controls (e.g. `page`, `radioselect` et c.)
 
-Which is not to say one cannot inherit from any of the standard controls should one want to.
+A control can also inherit from any of the standard controls or from both the `input_control` and `container_control`.
 
-The input control and container control are virtually inherited from control, meaning their constructor has to be called seperately, depending on if their functionality is needed. 
+The input control and container control are virtually inherited from control (the Diamond Problem), meaning their constructors have to be called seperately, depending on if their functionality is needed. 
 
-The control constructor has a special parameter, `bool embedded_title` which dictates if the title should be displayed above the control or embedded in it. An example of a control with an embedded title is the button.
+Inheriting from `input_control` requires a template parameter, that is, the type of value the control should hold.
+
+The control constructor has a special parameter, `bool embedded_title` which dictates if the title should be displayed above the control or embedded in it, such as is the case with for example the button.
 
 ## Two functions
 
-A control requires the implementation of two functions to function properly.
-1. `control::_handle_input`
-2. `control::_update_body`
+A control requires the implementation of at least two functions to function properly.
+1. `control::_handle_input` - recieves the key events and describes how the control should react to them
+2. `control::_update_body` - should build the control body for rendering. This is done via the function `_body::add` which adds a line to the body or `_body::append` which appends a string to the last line in the body
 
 The first describes how the control should respond to user input and the second describes how the body of the control should be drawn.
 
