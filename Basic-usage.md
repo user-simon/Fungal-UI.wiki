@@ -30,6 +30,8 @@ ui.display("button_name");
 ui.exec();
 ```
 
+This lone button is neither useful nor pretty (much like myself) so let's get it some friends.
+
 ### Pages
 
 A page is a control which is used to display a number of different controls at once. They are equivalent to your traditional UI framework's vertical layout. They are responsible for formatting, layout, and internal scrolling when controls go out of the bounds of the console. Controls can be added to a page with a similar syntax to that of adding controls to the ui - either with `page::add` or with the << operator.
