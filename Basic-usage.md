@@ -30,6 +30,10 @@ ui.display("button_name");
 ui.exec();
 ```
 
+<p align="center">
+<img src="https://i.imgur.com/YZjCDDe.png" width="60%">
+</p>
+
 This lone button is neither useful nor pretty (much like myself) so let's get it some friends.
 
 ### Pages
@@ -66,6 +70,10 @@ page* new_page = new page("new_page", "Example page");
     ui << new_page;
 }
 ```
+
+<p align="center">
+<img src="https://i.imgur.com/wKZpwM7.png" width="60%">
+</p>
 
 ### Retrieving controls
 
@@ -154,5 +162,8 @@ int main()
 	ui.display(login_page);
 	ui.exec();
 }
-
 ```
+
+<p align="center">
+<img src="https://i.imgur.com/BScHHC8.gif" width="60%">
+</p>
