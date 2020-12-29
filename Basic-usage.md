@@ -96,7 +96,7 @@ checkbox* some_checkbox = ui.get_as<checkbox>("some_checkbox_name");
 bool checkbox_value = some_checkbox->value();
 
 // ui::get_value
-std::string textfield_value = ui.get_value<textfield>("some_textfield_name");
+std::string textfield_value = ui.get_value<std::string>("some_textfield_name");
 ```
 
 ### Callbacks
