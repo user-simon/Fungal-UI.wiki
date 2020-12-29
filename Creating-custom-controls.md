@@ -59,3 +59,7 @@ bool randomizer::_handle_input(key_event& event)
     return true;
 }
 ```
+
+<p align="center">
+<img src="https://i.imgur.com/nlaAQcg.gif" width="60%">
+</p>
