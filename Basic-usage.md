@@ -115,7 +115,9 @@ control* some_control = ui.get("some_control_name");
 some_control->on_update = on_enter_callback;
 ```
 
-To bind a callback to a member function, you have to first [bind the function](https://stackoverflow.com/questions/7582546/using-generic-stdfunction-objects-with-member-functions-in-one-class).
+To set a callback to a member function, you have to first [bind the function](https://stackoverflow.com/questions/7582546/using-generic-stdfunction-objects-with-member-functions-in-one-class).
+
+Some controls may have different callback arguments or return types, as such it's important to set the callback from the correct type and not from a generic `control*` to make sure the overriding callback is being set, as that is the one which will be called.
 
 ## Example
 
