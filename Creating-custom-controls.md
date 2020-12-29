@@ -61,5 +61,5 @@ bool randomizer::_handle_input(key_event& event)
 ```
 
 <p align="center">
-<img src="https://i.imgur.com/nlaAQcg.gif" width="60%">
+<img src="https://i.imgur.com/nlaAQcg.gif" width="70%">
 </p>
