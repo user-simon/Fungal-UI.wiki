@@ -31,7 +31,7 @@ ui.exec();
 ```
 
 <p align="center">
-<img src="https://i.imgur.com/YZjCDDe.png" width="60%">
+<img src="https://i.imgur.com/YZjCDDe.png" width="70%">
 </p>
 
 This lone button is neither useful nor pretty (much like myself) so let's get it some friends.
@@ -72,7 +72,7 @@ page* new_page = new page("new_page", "Example page");
 ```
 
 <p align="center">
-<img src="https://i.imgur.com/wKZpwM7.png" width="60%">
+<img src="https://i.imgur.com/wKZpwM7.png" width="70%">
 </p>
 
 ### Retrieving controls
@@ -165,5 +165,5 @@ int main()
 ```
 
 <p align="center">
-<img src="https://i.imgur.com/BScHHC8.gif" width="60%">
+<img src="https://i.imgur.com/BScHHC8.gif" width="70%">
 </p>
