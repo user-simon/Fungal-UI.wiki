@@ -8,8 +8,8 @@ To set up the use of Fungal UI in your project:
 * Add `release/path/include` to your additional include directory
 * Add:
 
-    * for x64 `release/path/lib64/[configuration]`
     * for x32 `release/path/lib/[configuration]`
+    * for x64 `release/path/lib64/[configuration]`
 
     to your additional library directories
 
