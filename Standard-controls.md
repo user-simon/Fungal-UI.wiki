@@ -1,0 +1,1 @@
+The standard controls are controls which are implemented by default in the Fungal UI framework.
