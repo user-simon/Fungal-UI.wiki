@@ -1,4 +1,0 @@
-* Standard controls
-
-  * Button
-  * Buttonbox
