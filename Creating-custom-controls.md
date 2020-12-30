@@ -7,11 +7,11 @@ There are primarily three _classes_ of controls which can be inherited from:
 2. `input_control` - type of control which has a retrievable and settable value, most often used for user input (e.g. `textfield`, `checkbox` et c.)
 3. `container_control` - type of control which contains other controls (e.g. `page`, `radioselect` et c.)
 
-A control can also inherit from any of the standard controls or from both the `input_control` and `container_control`.
+A control can also inherit from any of the standard controls or from both `input_control` and `container_control`.
 
-The input control and container control are virtually inherited from control (the Diamond Problem), meaning their constructors have to be called seperately, depending on if their functionality is needed. 
+Input controls and container controls are virtually inherited from control (because of the Diamond Problem), meaning their constructors have to be called seperately, depending on if their functionality is needed. 
 
-Inheriting from `input_control` requires a template parameter, that is, the type of value the control should hold.
+Inheriting from `input_control` requires a template parameter which describes the type of value the control should hold.
 
 The control constructor has a special parameter, `bool embedded_title` which dictates if the title should be displayed above the control or embedded in it, such as is the case with for example the button.
 
@@ -20,8 +20,6 @@ The control constructor has a special parameter, `bool embedded_title` which dic
 A control requires the implementation of at least two functions to function properly.
 1. `control::_handle_input` - recieves the key events and describes how the control should react to them
 2. `control::_update_body` - should build the control body for rendering. This is done via the function `_body::add` which adds a line to the body or `_body::append` which appends a string to the last line in the body
-
-The first describes how the control should respond to user input and the second describes how the body of the control should be drawn.
 
 ## Example
 You can check any of the standard controls for implementation examples but here's a simplified version:
