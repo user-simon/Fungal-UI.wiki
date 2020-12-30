@@ -134,33 +134,33 @@ With this information in mind, here's the code for a simple login screen. The co
 ```cpp
 void on_login(control*)
 {
-	std::string username = ui.get_value<std::string>("text_username");
-	std::string password = ui.get_value<std::string>("text_password");
-	
-	if (username == "admin" && password == "password1")
-		ui.display("second_page");
+    std::string username = ui.get_value<std::string>("text_username");
+    std::string password = ui.get_value<std::string>("text_password");
+    
+    if (username == "admin" && password == "password1")
+        ui.display("second_page");
 }
 
 int main()
 {
-	ui.init();
-	
-	page* login_page = new page("login_page", "Login");
-	{
-		*login_page << new textfield("text_username", "Username");
-		*login_page << new textfield("text_password", "Password", "", true);
-		*login_page << new button("button_confirm_login", "Login", on_login);
-		
-		ui << login_page;
-	}
-	
-	page* second_page = new page("second_page", "This is a second page");
-	{
-		ui << second_page;
-	}
-	
-	ui.display(login_page);
-	ui.exec();
+    ui.init();
+    
+    page* login_page = new page("login_page", "Login");
+    {
+        *login_page << new textfield("text_username", "Username");
+        *login_page << new textfield("text_password", "Password", "", true);
+        *login_page << new button("button_confirm_login", "Login", on_login);
+        
+        ui << login_page;
+    }
+    
+    page* second_page = new page("second_page", "This is a second page");
+    {
+        ui << second_page;
+    }
+    
+    ui.display(login_page);
+    ui.exec();
 }
 ```
 
