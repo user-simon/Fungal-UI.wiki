@@ -16,4 +16,4 @@ To set up the use of Fungal UI in your project:
 * Add `fui.lib` to your additional dependencies
 * Add `#include <fui/fui.h>` somewhere in your source
 
-All classes and functions are under the namespace `fungal`.
+All classes and functions are available under the namespace `fungal`.
