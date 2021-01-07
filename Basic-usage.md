@@ -120,7 +120,7 @@ void on_enter_callback(control* sender)
 }
 
 control* some_control = ui.get("some_control_name");
-some_control->on_update = on_enter_callback;
+some_control->on_enter = on_enter_callback;
 ```
 
 To set a callback to a member function, you have to first [bind the function](https://stackoverflow.com/questions/7582546/using-generic-stdfunction-objects-with-member-functions-in-one-class).
