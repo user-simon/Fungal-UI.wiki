@@ -25,6 +25,8 @@ A control requires the implementation of at least two functions to function prop
 You can check any of the standard controls for implementation examples but here's a simplified version:
 
 ```cpp
+// randomizer.h
+
 // control which randomizes a boolean value when the user prompts it to
 class randomizer : public input_control<bool>
 {
