@@ -46,7 +46,7 @@ In our example, let's instead add a button and a textfield to a page.
 // initializes variables and the console environment
 ui.init();
 
-// create a page with a single button
+// create a page with a button and a textfield
 page* new_page = new page("new_page", "Example page");
 *new_page << new button("button_name", "Press me", NULL);
 *new_page << new textfield("textfield_name", "Type something");
