@@ -2,7 +2,7 @@ Welcome to the Fungal UI wiki. This is hardly complicated stuff but it might be 
 
 ### Setting up Fungal UI
 
-:warning: Make sure you're using C++17 in your project
+:warning: Make sure you're using C++17 or later in your project
 
 To set up the use of Fungal UI in your project:
 * Download the latest [release](https://github.com/usercynical/Fungal-UI/releases)
